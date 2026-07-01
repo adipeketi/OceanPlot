@@ -1,0 +1,7 @@
+C:\Users\adipe\AppData\Roaming\Python\Python312\Scripts\pyside6-designer.exe
+
+
+
+
+steps to update the interface
+run the commend "C:\Users\adipe\AppData\Roaming\Python\Python312\Scripts\pyuic6.exe" -x mainwindow.ui -o ui_mainwindow.py (with the columns at the starting)
